@@ -192,6 +192,14 @@
       "stage": "live"
     },
     {
+      "domain": "bschoolx.com",
+      "name": "bSchoolX",
+      "color": "#A3C1AD",
+      "line": "Learn to build businesses on Bitcoin, in rooms.",
+      "stage": "coming",
+      "pinned": true
+    },
+    {
       "domain": "bsearchx.com",
       "name": "bSearchX",
       "color": "#F5B800",
