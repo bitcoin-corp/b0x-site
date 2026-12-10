@@ -52,7 +52,7 @@ function resumeDraft() {
 
 /* ---------- the legacy Connect bWalletX scripts (Projects still signs in with them) ---------- */
 function loadWalletScripts() {
-  const CONNECT = ['https://unpkg.com/@bwalletx/connect@0.9.2/dist/bwalletx-connect.global.js', 'sha384-xb1vt0XOpOC5IKE9m97hKpJngyE0s3O+DsGAw2iEXUwsMiyrXBoPkEQFc1XOgBTp'];
+  const CONNECT = ['https://connect.bwalletx.com/0.9.6/connect.js', 'sha384-JrKn6rkN1OZdks1REhAFsoneBi8zSLiwgQm3P+s6CSuhhu5HPenFkKMbSnUS8FPU'];
   for (const [src, sri] of [CONNECT, ['https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js', 'sha384-mZT2gIty7ZDdOGkxfP6joZcYdMW1Jvj9dRlfpTmaJAKKXTqzygtB22k7FLe+KZC1'], ['/bwx.js']]) {
     const s = document.createElement('script'); s.src = src; s.async = false;
     if (sri) { s.integrity = sri; s.crossOrigin = 'anonymous'; }
