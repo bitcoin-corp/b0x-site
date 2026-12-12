@@ -23,6 +23,13 @@
       "stage": "live"
     },
     {
+      "domain": "bcomputex.com",
+      "name": "bComputeX",
+      "color": "#F5B800",
+      "line": "Sell your spare GPU and CPU for BSV.",
+      "stage": "coming"
+    },
+    {
       "domain": "bdnsx.com",
       "name": "bDNSX",
       "color": "#60A5FA",
@@ -189,6 +196,13 @@
       "name": "bRadioX",
       "color": "#A0522D",
       "line": "Radio you can join.",
+      "stage": "live"
+    },
+    {
+      "domain": "brecordx.com",
+      "name": "bRecordX",
+      "color": "#F5B800",
+      "line": "Your AI conversations, sealed with your key.",
       "stage": "live"
     },
     {
