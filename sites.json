@@ -299,6 +299,13 @@
       "stage": "live"
     },
     {
+      "domain": "bvoucherx.com",
+      "name": "bVoucherX",
+      "color": "#FF5C8D",
+      "line": "Gift vouchers for independent shops.",
+      "stage": "coming"
+    },
+    {
       "domain": "bwalletx.com",
       "name": "bWalletX",
       "color": "#F5B800",
