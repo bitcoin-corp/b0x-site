@@ -72,6 +72,13 @@
       "stage": "live"
     },
     {
+      "domain": "bidentityx.com",
+      "name": "bIdentityX",
+      "color": "#9BE7FF",
+      "line": "Prove your age, keep your name. Early version.",
+      "stage": "live"
+    },
+    {
       "domain": "bjobsx.com",
       "name": "bJobsX",
       "color": "#2FD4C4",
