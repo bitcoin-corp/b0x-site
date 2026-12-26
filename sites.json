@@ -41,7 +41,7 @@
       "domain": "bdatabasex.com",
       "name": "bDatabaseX",
       "color": "#818CF8",
-      "line": "",
+      "line": "A database with payments and timestamps built in.",
       "stage": "soon"
     },
     {
@@ -69,7 +69,7 @@
       "domain": "benergyx.com",
       "name": "bEnergyX",
       "color": "#FDE047",
-      "line": "",
+      "line": "Pay for energy as you use it.",
       "stage": "soon"
     },
     {
@@ -105,7 +105,7 @@
       "domain": "bgoldx.com",
       "name": "bGoldX",
       "color": "#F5B800",
-      "line": "",
+      "line": "For gold dealers who want to issue gold tokens.",
       "stage": "soon"
     },
     {
