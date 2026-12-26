@@ -27,7 +27,8 @@
       "name": "bComputeX",
       "color": "#F5B800",
       "line": "Sell your spare GPU and CPU for BSV.",
-      "stage": "live"
+      "stage": "live",
+      "new": true
     },
     {
       "domain": "bdnsx.com",
@@ -70,6 +71,14 @@
       "color": "#F5B800",
       "line": "Connect your GitHub repos and give each one a room.",
       "stage": "live"
+    },
+    {
+      "domain": "bidentityx.com",
+      "name": "bIdentityX",
+      "color": "#9BE7FF",
+      "line": "Prove your age, keep your name. Early version.",
+      "stage": "live",
+      "new": true
     },
     {
       "domain": "bjobsx.com",
@@ -303,7 +312,8 @@
       "name": "bVoucherX",
       "color": "#FF5C8D",
       "line": "Gift vouchers for independent shops.",
-      "stage": "coming"
+      "stage": "live",
+      "new": true
     },
     {
       "domain": "bwalletx.com",

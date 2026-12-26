@@ -125,10 +125,10 @@ const REG = JSON.parse(readFileSync(new URL('./names.json', import.meta.url), 'u
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const chainBy = Object.fromEntries(Object.entries(REG).filter(([, v]) => v.source).map(([name, v]) => [v.source, { name, v: v.versions.length }]));
 const RANK = { live: 1, coming: 1.5, soon: 2, sale: 3, down: 4 };
-const FIRST = 'bwalletx.com'; // the carousel opens on bWalletX
+const FIRST = 'bwalletx.com'; // the carousel opens on bWalletX, then the sites marked `new` in sites.json
 const gallery = SITES.sites
   .map((s) => { const slug = s.domain.replace(/\.com$/, ''); return { ...s, slug, chain: chainBy[s.domain] || null, shot: existsSync(new URL(`./img/sites/${slug}.webp`, import.meta.url)) }; })
-  .sort((a, b) => (b.domain === FIRST) - (a.domain === FIRST) || (!!b.chain - !!a.chain) || RANK[a.stage] - RANK[b.stage] || a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
+  .sort((a, b) => (b.domain === FIRST) - (a.domain === FIRST) || (!!b.new - !!a.new) || (!!b.chain - !!a.chain) || RANK[a.stage] - RANK[b.stage] || a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
 // `coming`: a built page for a service that isn't open yet. It sits with Live (the page is built and serving) but its
 // chip says "Coming soon", never Live (CEO: a service is Live only when it works).
 const groupOf = (s) => (s.stage === 'live' || s.stage === 'coming' ? 'live' : s.stage === 'soon' ? 'soon' : 'out');
