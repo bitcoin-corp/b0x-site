@@ -103,6 +103,7 @@ ${foot ?? `<footer class="site wrap">
   <p class="disclose">${DISCLOSE}</p>
 </footer>`}
 ${wallet ? `<script src="https://connect.bwalletx.com/0.9.6/connect.js" integrity="sha384-JrKn6rkN1OZdks1REhAFsoneBi8zSLiwgQm3P+s6CSuhhu5HPenFkKMbSnUS8FPU" crossorigin="anonymous"></script>
+<script src="/connect-backup.js"></script>
 <script src="/vendor/qrcode-generator/qrcode-1.4.4.js" integrity="sha384-8FWZA6BGMXhsfO+BLtrJK0We6gg5o1JyO8xQm6peWDEUs17ACA5ziE/NIAkl9z2k"></script>
 <script src="/bwx.js"></script>
 ` : ''}<script>
