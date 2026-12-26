@@ -31,6 +31,20 @@
       "new": true
     },
     {
+      "domain": "bcreditsx.com",
+      "name": "bCreditsX",
+      "color": "#FDA4AF",
+      "line": "Sell credits for your business.",
+      "stage": "soon"
+    },
+    {
+      "domain": "bdatabasex.com",
+      "name": "bDatabaseX",
+      "color": "#818CF8",
+      "line": "",
+      "stage": "soon"
+    },
+    {
       "domain": "bdnsx.com",
       "name": "bDNSX",
       "color": "#60A5FA",
@@ -52,11 +66,26 @@
       "stage": "live"
     },
     {
+      "domain": "benergyx.com",
+      "name": "bEnergyX",
+      "color": "#FDE047",
+      "line": "",
+      "stage": "soon"
+    },
+    {
       "domain": "bfriendsx.com",
       "name": "bFriendsX",
       "color": "#E8613C",
       "line": "Bring your people with you.",
       "stage": "live"
+    },
+    {
+      "domain": "bgalleryx.com",
+      "name": "bGalleryX",
+      "color": "#D94E64",
+      "line": "The private room for an artwork’s record.",
+      "stage": "coming",
+      "pinned": true
     },
     {
       "domain": "bgamesx.com",
@@ -71,6 +100,13 @@
       "color": "#F5B800",
       "line": "Connect your GitHub repos and give each one a room.",
       "stage": "live"
+    },
+    {
+      "domain": "bgoldx.com",
+      "name": "bGoldX",
+      "color": "#F5B800",
+      "line": "",
+      "stage": "soon"
     },
     {
       "domain": "bidentityx.com",
@@ -135,7 +171,7 @@
       "name": "bModelX",
       "color": "#F5B800",
       "line": "Your 3D models, minted and spun in your wallet.",
-      "stage": "soon"
+      "stage": "live"
     },
     {
       "domain": "bmoneyx.com",
@@ -182,8 +218,8 @@
     {
       "domain": "bphonex.com",
       "name": "bPhoneX",
-      "color": "#F5B800",
-      "line": "",
+      "color": "#4ADE80",
+      "line": "Phone numbers and calls, in your wallet.",
       "stage": "soon"
     },
     {
@@ -199,6 +235,21 @@
       "color": "#EC4899",
       "line": "Your pictures: AI pictures, cards and your photos.",
       "stage": "live"
+    },
+    {
+      "domain": "bpositivex.com",
+      "name": "bPositiveX",
+      "color": "#FBBF24",
+      "line": "One day at a time, with friends who have your back.",
+      "stage": "live"
+    },
+    {
+      "domain": "bpropertyx.com",
+      "name": "bPropertyX",
+      "color": "#D4806A",
+      "line": "The private deal room for luxury property.",
+      "stage": "coming",
+      "pinned": true
     },
     {
       "domain": "bradiox.com",
@@ -255,6 +306,13 @@
       "name": "bSocialX",
       "color": "#5AB8FF",
       "line": "Spaces for every social app.",
+      "stage": "live"
+    },
+    {
+      "domain": "bspacesx.com",
+      "name": "bSpacesX",
+      "color": "#F472B6",
+      "line": "Live audio rooms anyone can join.",
       "stage": "live"
     },
     {
