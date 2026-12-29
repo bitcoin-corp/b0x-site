@@ -218,9 +218,9 @@
     {
       "domain": "bphonex.com",
       "name": "bPhoneX",
-      "color": "#4ADE80",
-      "line": "Phone numbers and calls, in your wallet.",
-      "stage": "soon"
+      "color": "#22B8CF",
+      "line": "Call a name, not a number.",
+      "stage": "coming"
     },
     {
       "domain": "bphotosx.com",
@@ -319,8 +319,8 @@
       "domain": "bstorex.com",
       "name": "bStoreX",
       "color": "#FF6F61",
-      "line": "Sell digital things, paid in Bitcoin.",
-      "stage": "live"
+      "line": "Storage for businesses and apps.",
+      "stage": "coming"
     },
     {
       "domain": "bsvapi.com",
