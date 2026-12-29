@@ -303,7 +303,7 @@ ${Object.entries(REG).sort(([a], [b]) => a.localeCompare(b)).map(([n, v]) => `${
   <p class="kicker">Private files</p><h2>That's bDriveX.</h2>
   <div class="prose"><p><a class="gold" href="https://bdrivex.com">bDriveX</a> is the bWalletX family's drive for private files. Files are encrypted on your device before upload; the server holds only ciphertext. You share with a link only the people you choose can open.</p>
   <p>It's an invite-only beta, and there are no backups yet. It isn't web hosting: it can't serve a public website.</p>
-  <p class="small">bStoreX, at bstorex.com, is the bWalletX store (themes and packs). It isn't storage.</p></div>
+  <p class="small">bStoreX, at bstorex.com, will be storage for businesses and apps. It's a preview today, and nothing is open yet.</p></div>
 </div></section>
 <section style="border-bottom:0"><div class="wrap">${cta('<a class="btn ghost" href="/publish">How publishing works</a>')}</div></section>`,
 });
@@ -528,7 +528,7 @@ pages['about'] = layout({
   <div><p class="kicker">Where it fits</p><h2>One family, one wallet.</h2><p style="color:var(--ink2)">b0-x is built and run by The Bitcoin Corporation Ltd, the company behind the bWalletX family. It doesn't reinvent minting or wallets. It ties them together for one job: deploying websites.</p></div>
   <div class="grid2" style="margin-top:0">
     <div class="card"><h3>bWalletX</h3><p>Our BRC-100 wallet. Your sign-in and how you pay. Any BRC-100 wallet works.</p></div>
-    <div class="card"><h3>bStoreX</h3><p>The bWalletX store: themes and packs. Not storage.</p></div>
+    <div class="card"><h3>bStoreX</h3><p>Storage for businesses and apps. A preview today: nothing is open yet.</p></div>
     <div class="card"><h3>bDriveX</h3><p>Private files, encrypted on your device before upload. Invite-only beta, no backups yet. Not web hosting.</p></div>
     <div class="card"><h3>bWebX</h3><p>Mints websites on chain. b0-x publishes through it.</p></div>
     <div class="card"><h3>bMintX</h3><p>Minting for everything else: media, collections, tokens.</p></div>
