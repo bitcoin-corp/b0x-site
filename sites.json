@@ -61,7 +61,7 @@
     {
       "domain": "bdrivex.com",
       "name": "bDriveX",
-      "color": "#14A5B8",
+      "color": "#22C55E",
       "line": "Your files, sealed on your device.",
       "stage": "live"
     },
@@ -133,7 +133,7 @@
     {
       "domain": "bmailx.com",
       "name": "bMailX",
-      "color": "#7B6CFF",
+      "color": "#F25F5C",
       "line": "Email that pays.",
       "stage": "live"
     },
@@ -390,7 +390,7 @@
     {
       "domain": "bwriterx.com",
       "name": "bWriterX",
-      "color": "#FFA94D",
+      "color": "#F5B800",
       "line": "Write it down. Keep it forever.",
       "stage": "live"
     }
