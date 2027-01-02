@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-02",
+  "checked": "2027-01-02",
   "sites": [
     {
       "domain": "badvertisingx.com",
@@ -48,7 +48,7 @@
       "domain": "bdnsx.com",
       "name": "bDNSX",
       "color": "#60A5FA",
-      "line": "Prove you own a domain, then tokenise it.",
+      "line": "Prove you own a domain with your wallet.",
       "stage": "soon"
     },
     {
@@ -75,8 +75,8 @@
     {
       "domain": "bfriendsx.com",
       "name": "bFriendsX",
-      "color": "#E8613C",
-      "line": "Bring your people with you.",
+      "color": "#5AD8FF",
+      "line": "Share with your friends.",
       "stage": "live"
     },
     {
@@ -155,8 +155,8 @@
     {
       "domain": "bmessagex.com",
       "name": "bMessageX",
-      "color": "#F5B800",
-      "line": "Private by default.",
+      "color": "#E45FC0",
+      "line": "Channels and direct messages for your team and community.",
       "stage": "live"
     },
     {
@@ -176,7 +176,7 @@
     {
       "domain": "bmoneyx.com",
       "name": "bMoneyX",
-      "color": "#1E8E4E",
+      "color": "#22CA8A",
       "line": "Your money history, yours.",
       "stage": "live"
     },
@@ -225,7 +225,7 @@
     {
       "domain": "bphotosx.com",
       "name": "bPhotosX",
-      "color": "#F5B800",
+      "color": "#A3E635",
       "line": "Your photos, minted privately.",
       "stage": "live"
     },
@@ -290,9 +290,9 @@
     {
       "domain": "bsheetsx.com",
       "name": "bSheetsX",
-      "color": "#22C55E",
-      "line": "Your spreadsheets.",
-      "stage": "soon"
+      "color": "#4C6FFF",
+      "line": "Spreadsheets that stay yours. Opens Excel files.",
+      "stage": "live"
     },
     {
       "domain": "bsignx.com",
@@ -332,16 +332,16 @@
     {
       "domain": "bsvex.com",
       "name": "BSVEX",
-      "color": "#7A8494",
-      "line": "A non-custodial exchange for BSV-21 tokens.",
+      "color": "#19C2A0",
+      "line": "See what’s on BSV: tokens, art, music and films. Browsing only.",
       "stage": "live"
     },
     {
       "domain": "bterminalx.com",
       "name": "bTerminalX",
       "color": "#A3A3A3",
-      "line": "The CLI for your own wallet and agents.",
-      "stage": "soon"
+      "line": "The pro CLI for your wallet and agents.",
+      "stage": "live"
     },
     {
       "domain": "bticketsx.com",
@@ -384,7 +384,7 @@
       "domain": "bwebx.com",
       "name": "bWebX",
       "color": "#38BDF8",
-      "line": "Websites, made by b.",
+      "line": "Websites, made in the family.",
       "stage": "live"
     },
     {
